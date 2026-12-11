@@ -1,0 +1,10 @@
+/build*/
+/.DS_Store
+/*.docx
+/*.pages
+*.profraw
+*.profdata
+/reports/coursework.docx
+!/reports/tests.xml
+!/reports/coverage.xml
+!/tools/report_tests.py

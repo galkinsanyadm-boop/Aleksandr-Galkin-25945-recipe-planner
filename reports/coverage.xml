@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='utf-8'?>
+<coverage>
+  <summary>
+    <lines count="715" covered="715" percent="100.00" />
+    <functions count="50" covered="50" percent="100.00" />
+    <branches count="118" covered="117" percent="99.15" />
+  </summary>
+  <file path="src/main.cpp">
+    <summary>
+      <lines count="25" covered="25" percent="100.00" />
+      <functions count="1" covered="1" percent="100.00" />
+      <branches count="8" covered="7" percent="87.50" />
+    </summary>
+    <functions>
+      <function name="main" line="15" count="3" />
+    </functions>
+    <branches>
+      <branch line="25" column="9" end_line="25" end_column="34" true_count="3" false_count="0" />
+      <branch line="31" column="13" end_line="31" end_column="29" true_count="1" false_count="2" />
+      <branch line="31" column="13" end_line="31" end_column="55" true_count="2" false_count="1" />
+      <branch line="31" column="33" end_line="31" end_column="55" true_count="1" false_count="1" />
+    </branches>
+  </file>
+  <file path="src/main_window.cpp">
+    <summary>
+      <lines count="448" covered="448" percent="100.00" />
+      <functions count="20" covered="20" percent="100.00" />
+      <branches count="54" covered="54" percent="100.00" />
+    </summary>
+    <functions>
+      <function name="_ZN5meals10MainWindowC2ERNS_7StorageEP7QWidget" line="36" count="7" />
+      <function name="_ZN5meals10MainWindow16createRecipePageEv" line="126" count="7" />
+      <function name="_ZN5meals10MainWindow17createPlannerPageEv" line="231" count="7" />
+      <function name="_ZN5meals10MainWindow16addIngredientRowEv" line="328" count="7" />
+      <function name="_ZN5meals10MainWindow11beginRecipeEv" line="338" count="4" />
+      <function name="_ZN5meals10MainWindow15closeRecipeFormEv" line="351" count="3" />
+      <function name="_ZN5meals10MainWindow16addRecipeToListsERKNS_6RecipeE" line="358" count="8" />
+      <function name="_ZN5meals10MainWindow10showRecipeEv" line="374" count="13" />
+      <function name="_ZN5meals10MainWindow10saveRecipeEv" line="399" count="7" />
+      <function name="_ZN5meals10MainWindow16updateMealChoiceEv" line="436" count="15" />
+      <function name="_ZN5meals10MainWindow10updateMenuEv" line="445" count="17" />
+      <function name="_ZN5meals10MainWindow8saveMealEi" line="487" count="4" />
+      <function name="main_window.cpp:_ZN5meals12_GLOBAL__N_110showStatusEP6QLabelRK7QStringb" line="27" count="11" />
+      <function name="main_window.cpp:_ZZN5meals10MainWindow16createRecipePageEvENK3$_0clEv" line="217" count="3" />
+      <function name="main_window.cpp:_ZZN5meals10MainWindow16createRecipePageEvENK3$_1clEv" line="222" count="1" />
+      <function name="main_window.cpp:_ZZN5meals10MainWindow17createPlannerPageEvENK3$_0clEv" line="306" count="4" />
+      <function name="main_window.cpp:_ZZN5meals10MainWindow17createPlannerPageEvENK3$_1clEv" line="312" count="1" />
+      <function name="main_window.cpp:_ZZN5meals10MainWindow17createPlannerPageEvENK3$_2clEv" line="316" count="7" />
+      <function name="main_window.cpp:_ZZN5meals10MainWindow17createPlannerPageEvENK3$_3clEv" line="320" count="3" />
+      <function name="main_window.cpp:_ZZN5meals10MainWindow17createPlannerPageEvENK3$_4clEv" line="323" count="1" />
+    </functions>
+    <branches>
+      <branch line="114" column="31" end_line="114" end_column="32" true_count="6" false_count="7" />
+      <branch line="117" column="9" end_line="117" end_column="26" true_count="4" false_count="3" />
+      <branch line="242" column="23" end_line="242" end_column="40" true_count="49" false_count="7" />
+      <branch line="273" column="24" end_line="273" end_column="42" true_count="21" false_count="7" />
+      <branch line="331" column="26" end_line="331" end_column="62" true_count="21" false_count="7" />
+      <branch line="376" column="28" end_line="376" end_column="32" true_count="10" false_count="3" />
+      <branch line="377" column="9" end_line="377" end_column="16" true_count="3" false_count="10" />
+      <branch line="384" column="39" end_line="384" end_column="40" true_count="11" false_count="10" />
+      <branch line="389" column="9" end_line="389" end_column="40" true_count="5" false_count="5" />
+      <branch line="402" column="27" end_line="402" end_column="57" true_count="9" false_count="5" />
+      <branch line="406" column="17" end_line="406" end_column="31" true_count="3" false_count="6" />
+      <branch line="406" column="35" end_line="406" end_column="53" true_count="2" false_count="1" />
+      <branch line="406" column="57" end_line="406" end_column="71" true_count="1" false_count="1" />
+      <branch line="413" column="17" end_line="413" end_column="31" true_count="2" false_count="6" />
+      <branch line="449" column="28" end_line="449" end_column="32" true_count="5" false_count="12" />
+      <branch line="453" column="9" end_line="453" end_column="13" true_count="5" false_count="12" />
+      <branch line="455" column="28" end_line="455" end_column="46" true_count="15" false_count="5" />
+      <branch line="461" column="27" end_line="461" end_column="44" true_count="35" false_count="5" />
+      <branch line="468" column="28" end_line="468" end_column="46" true_count="36" false_count="12" />
+      <branch line="474" column="33" end_line="474" end_column="34" true_count="141" false_count="17" />
+      <branch line="476" column="25" end_line="476" end_column="29" true_count="105" false_count="36" />
+      <branch line="477" column="28" end_line="477" end_column="32" true_count="105" false_count="36" />
+      <branch line="479" column="30" end_line="479" end_column="36" true_count="7" false_count="134" />
+      <branch line="495" column="36" end_line="495" end_column="48" true_count="2" false_count="2" />
+      <branch line="28" column="26" end_line="28" end_column="31" true_count="6" false_count="5" />
+      <branch line="218" column="13" end_line="218" end_column="44" true_count="2" false_count="1" />
+      <branch line="218" column="48" end_line="218" end_column="76" true_count="1" false_count="1" />
+    </branches>
+  </file>
+  <file path="src/model.cpp">
+    <summary>
+      <lines count="100" covered="100" percent="100.00" />
+      <functions count="17" covered="17" percent="100.00" />
+      <branches count="32" covered="32" percent="100.00" />
+    </summary>
+    <functions>
+      <function name="_ZN5meals6RecipeC2EiRKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEERKNS1_6vectorINS_10IngredientENS5_ISB_EEEES9_" line="41" count="123" />
+      <function name="_ZNK5meals6Recipe2idEv" line="64" count="289" />
+      <function name="_ZNK5meals6Recipe4nameEv" line="68" count="79" />
+      <function name="_ZNK5meals6Recipe11ingredientsEv" line="72" count="78" />
+      <function name="_ZNK5meals6Recipe12instructionsEv" line="76" count="64" />
+      <function name="_ZN5meals10findRecipeERKNSt3__16vectorINS_6RecipeENS0_9allocatorIS2_EEEEi" line="80" count="154" />
+      <function name="_ZN5meals7dayNameEi" line="91" count="111" />
+      <function name="_ZN5meals8mealNameENS_8MealTypeE" line="98" count="98" />
+      <function name="_ZNK5meals8MealPlan8recipeIdEiNS_8MealTypeE" line="103" count="230" />
+      <function name="_ZN5meals8MealPlan9setRecipeEiNS_8MealTypeEi" line="107" count="32" />
+      <function name="_ZNK5meals11DayMenuView7entriesERKNS_8MealPlanEi" line="114" count="14" />
+      <function name="_ZNK5meals12WeekMenuView7entriesERKNS_8MealPlanEi" line="120" count="6" />
+      <function name="model.cpp:_ZN5meals12_GLOBAL__N_17hasTextERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE" line="11" count="380" />
+      <function name="model.cpp:_ZN5meals12_GLOBAL__N_18dayIndexEi" line="15" count="372" />
+      <function name="model.cpp:_ZN5meals12_GLOBAL__N_19mealIndexENS_8MealTypeE" line="22" count="356" />
+      <function name="model.cpp:_ZN5meals12_GLOBAL__N_116appendDayEntriesERNSt3__16vectorINS_9MenuEntryENS1_9allocatorIS3_EEEERKNS_8MealPlanEi" line="30" count="56" />
+      <function name="model.cpp:_ZZN5meals10findRecipeERKNSt3__16vectorINS_6RecipeENS0_9allocatorIS2_EEEEiENK3$_0clERKS2_" line="82" count="249" />
+    </functions>
+    <branches>
+      <branch line="42" column="9" end_line="42" end_column="15" true_count="1" false_count="122" />
+      <branch line="45" column="9" end_line="45" end_column="23" true_count="2" false_count="120" />
+      <branch line="48" column="9" end_line="48" end_column="28" true_count="1" false_count="119" />
+      <branch line="51" column="39" end_line="51" end_column="40" true_count="133" false_count="109" />
+      <branch line="52" column="13" end_line="52" end_column="38" true_count="3" false_count="130" />
+      <branch line="55" column="13" end_line="55" end_column="48" true_count="2" false_count="128" />
+      <branch line="55" column="52" end_line="55" end_column="76" true_count="3" false_count="125" />
+      <branch line="58" column="13" end_line="58" end_column="38" true_count="2" false_count="123" />
+      <branch line="85" column="9" end_line="85" end_column="31" true_count="136" false_count="18" />
+      <branch line="108" column="9" end_line="108" end_column="21" true_count="1" false_count="31" />
+      <branch line="122" column="23" end_line="122" end_column="40" true_count="42" false_count="6" />
+      <branch line="16" column="9" end_line="16" end_column="16" true_count="3" false_count="369" />
+      <branch line="16" column="20" end_line="16" end_column="38" true_count="4" false_count="365" />
+      <branch line="24" column="9" end_line="24" end_column="18" true_count="1" false_count="355" />
+      <branch line="24" column="22" end_line="24" end_column="42" true_count="4" false_count="351" />
+      <branch line="31" column="25" end_line="31" end_column="44" true_count="166" false_count="56" />
+    </branches>
+  </file>
+  <file path="src/model.h">
+    <summary>
+      <lines count="1" covered="1" percent="100.00" />
+      <functions count="1" covered="1" percent="100.00" />
+      <branches count="0" covered="0" percent="0.00" />
+    </summary>
+    <functions>
+      <function name="_ZN5meals8MenuViewD2Ev" line="60" count="36" />
+    </functions>
+    <branches />
+  </file>
+  <file path="src/storage.cpp">
+    <summary>
+      <lines count="141" covered="141" percent="100.00" />
+      <functions count="11" covered="11" percent="100.00" />
+      <branches count="24" covered="24" percent="100.00" />
+    </summary>
+    <functions>
+      <function name="_ZN5meals7StorageC2ERK7QString" line="39" count="20" />
+      <function name="_ZN5meals7StorageD2Ev" line="72" count="18" />
+      <function name="_ZN5meals7Storage5closeEv" line="77" count="20" />
+      <function name="_ZNK5meals7Storage11loadRecipesEv" line="85" count="26" />
+      <function name="_ZNK5meals7Storage15loadIngredientsEi" line="98" count="19" />
+      <function name="_ZNK5meals7Storage8loadPlanEv" line="115" count="21" />
+      <function name="_ZN5meals7Storage9addRecipeERKNS_6RecipeE" line="127" count="23" />
+      <function name="_ZN5meals7Storage8saveMealEiNS_8MealTypeEi" line="164" count="23" />
+      <function name="storage.cpp:_ZN5meals12_GLOBAL__N_113queryDatabaseERK12QSqlDatabaseRK7QString" line="14" count="121" />
+      <function name="storage.cpp:_ZN5meals12_GLOBAL__N_17prepareER9QSqlQueryRK7QString" line="23" count="81" />
+      <function name="storage.cpp:_ZN5meals12_GLOBAL__N_17executeER9QSqlQuery" line="30" count="84" />
+    </functions>
+    <branches>
+      <branch line="44" column="13" end_line="44" end_column="30" true_count="1" false_count="19" />
+      <branch line="89" column="12" end_line="89" end_column="24" true_count="19" false_count="26" />
+      <branch line="106" column="12" end_line="106" end_column="24" true_count="22" false_count="19" />
+      <branch line="119" column="12" end_line="119" end_column="24" true_count="18" false_count="21" />
+      <branch line="128" column="9" end_line="128" end_column="33" true_count="1" false_count="22" />
+      <branch line="143" column="37" end_line="143" end_column="38" true_count="24" false_count="22" />
+      <branch line="153" column="13" end_line="153" end_column="32" true_count="1" false_count="21" />
+      <branch line="167" column="9" end_line="167" end_column="15" true_count="1" false_count="22" />
+      <branch line="172" column="9" end_line="172" end_column="16" true_count="3" false_count="19" />
+      <branch line="16" column="9" end_line="16" end_column="25" true_count="1" false_count="120" />
+      <branch line="24" column="9" end_line="24" end_column="28" true_count="1" false_count="80" />
+      <branch line="31" column="9" end_line="31" end_column="22" true_count="5" false_count="79" />
+    </branches>
+  </file>
+</coverage>

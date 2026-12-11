@@ -1,0 +1,438 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="Darwin-c++" tests="30" failures="0" disabled="0" skipped="0" time="5" timestamp="2026-12-06T21:49:44">
+	<testcase name="RecipeTest.StoresRecipeFieldsAndIngredientOrder" classname="RecipeTest.StoresRecipeFieldsAndIngredientOrder" time="0.129701" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = RecipeTest.StoresRecipeFieldsAndIngredientOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RecipeTest
+[ RUN      ] RecipeTest.StoresRecipeFieldsAndIngredientOrder
+[       OK ] RecipeTest.StoresRecipeFieldsAndIngredientOrder (0 ms)
+[----------] 1 test from RecipeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="RecipeTest.AllowsDraftAndEmptyInstructions" classname="RecipeTest.AllowsDraftAndEmptyInstructions" time="0.125621" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = RecipeTest.AllowsDraftAndEmptyInstructions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RecipeTest
+[ RUN      ] RecipeTest.AllowsDraftAndEmptyInstructions
+[       OK ] RecipeTest.AllowsDraftAndEmptyInstructions (0 ms)
+[----------] 1 test from RecipeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="RecipeTest.RejectsInvalidRecipeFields" classname="RecipeTest.RejectsInvalidRecipeFields" time="0.130683" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = RecipeTest.RejectsInvalidRecipeFields
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RecipeTest
+[ RUN      ] RecipeTest.RejectsInvalidRecipeFields
+[       OK ] RecipeTest.RejectsInvalidRecipeFields (0 ms)
+[----------] 1 test from RecipeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="RecipeTest.RejectsInvalidIngredientFields" classname="RecipeTest.RejectsInvalidIngredientFields" time="0.124165" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = RecipeTest.RejectsInvalidIngredientFields
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RecipeTest
+[ RUN      ] RecipeTest.RejectsInvalidIngredientFields
+[       OK ] RecipeTest.RejectsInvalidIngredientFields (0 ms)
+[----------] 1 test from RecipeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="RecipeTest.FindsRecipeById" classname="RecipeTest.FindsRecipeById" time="0.12609" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = RecipeTest.FindsRecipeById
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RecipeTest
+[ RUN      ] RecipeTest.FindsRecipeById
+[       OK ] RecipeTest.FindsRecipeById (0 ms)
+[----------] 1 test from RecipeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="MealPlanTest.NamesDaysAndMeals" classname="MealPlanTest.NamesDaysAndMeals" time="0.1243" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = MealPlanTest.NamesDaysAndMeals
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MealPlanTest
+[ RUN      ] MealPlanTest.NamesDaysAndMeals
+[       OK ] MealPlanTest.NamesDaysAndMeals (0 ms)
+[----------] 1 test from MealPlanTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="MealPlanTest.SetsReplacesAndClearsRecipe" classname="MealPlanTest.SetsReplacesAndClearsRecipe" time="0.119197" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = MealPlanTest.SetsReplacesAndClearsRecipe
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MealPlanTest
+[ RUN      ] MealPlanTest.SetsReplacesAndClearsRecipe
+[       OK ] MealPlanTest.SetsReplacesAndClearsRecipe (0 ms)
+[----------] 1 test from MealPlanTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="MealPlanTest.RejectsInvalidDayMealAndRecipeId" classname="MealPlanTest.RejectsInvalidDayMealAndRecipeId" time="0.119764" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = MealPlanTest.RejectsInvalidDayMealAndRecipeId
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MealPlanTest
+[ RUN      ] MealPlanTest.RejectsInvalidDayMealAndRecipeId
+[       OK ] MealPlanTest.RejectsInvalidDayMealAndRecipeId (0 ms)
+[----------] 1 test from MealPlanTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="MenuViewTest.ShowsAllThreeMealsOfSelectedDay" classname="MenuViewTest.ShowsAllThreeMealsOfSelectedDay" time="0.119833" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = MenuViewTest.ShowsAllThreeMealsOfSelectedDay
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MenuViewTest
+[ RUN      ] MenuViewTest.ShowsAllThreeMealsOfSelectedDay
+[       OK ] MenuViewTest.ShowsAllThreeMealsOfSelectedDay (0 ms)
+[----------] 1 test from MenuViewTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="MenuViewTest.ShowsAllDaysInOrderWithoutUsingSelectedDay" classname="MenuViewTest.ShowsAllDaysInOrderWithoutUsingSelectedDay" time="0.122779" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = MenuViewTest.ShowsAllDaysInOrderWithoutUsingSelectedDay
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from MenuViewTest
+[ RUN      ] MenuViewTest.ShowsAllDaysInOrderWithoutUsingSelectedDay
+[       OK ] MenuViewTest.ShowsAllDaysInOrderWithoutUsingSelectedDay (0 ms)
+[----------] 1 test from MenuViewTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="StorageTest.StartsWithEmptyRecipeListAndMealPlan" classname="StorageTest.StartsWithEmptyRecipeListAndMealPlan" time="0.127073" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = StorageTest.StartsWithEmptyRecipeListAndMealPlan
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StorageTest
+[ RUN      ] StorageTest.StartsWithEmptyRecipeListAndMealPlan
+[       OK ] StorageTest.StartsWithEmptyRecipeListAndMealPlan (4 ms)
+[----------] 1 test from StorageTest (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="StorageTest.ReloadsRecipesAndPlanAfterOpeningFileAgain" classname="StorageTest.ReloadsRecipesAndPlanAfterOpeningFileAgain" time="0.136353" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = StorageTest.ReloadsRecipesAndPlanAfterOpeningFileAgain
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StorageTest
+[ RUN      ] StorageTest.ReloadsRecipesAndPlanAfterOpeningFileAgain
+[       OK ] StorageTest.ReloadsRecipesAndPlanAfterOpeningFileAgain (8 ms)
+[----------] 1 test from StorageTest (8 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (8 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="StorageTest.ReplacesAndClearsOnlyTheSelectedMeal" classname="StorageTest.ReplacesAndClearsOnlyTheSelectedMeal" time="0.124233" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = StorageTest.ReplacesAndClearsOnlyTheSelectedMeal
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StorageTest
+[ RUN      ] StorageTest.ReplacesAndClearsOnlyTheSelectedMeal
+[       OK ] StorageTest.ReplacesAndClearsOnlyTheSelectedMeal (2 ms)
+[----------] 1 test from StorageTest (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="StorageTest.KeepsSeparateDatabasesIndependent" classname="StorageTest.KeepsSeparateDatabasesIndependent" time="0.119583" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = StorageTest.KeepsSeparateDatabasesIndependent
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StorageTest
+[ RUN      ] StorageTest.KeepsSeparateDatabasesIndependent
+[       OK ] StorageTest.KeepsSeparateDatabasesIndependent (2 ms)
+[----------] 1 test from StorageTest (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="StorageTest.RejectsInvalidMealArgumentsWithoutChangingPlan" classname="StorageTest.RejectsInvalidMealArgumentsWithoutChangingPlan" time="0.117087" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = StorageTest.RejectsInvalidMealArgumentsWithoutChangingPlan
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StorageTest
+[ RUN      ] StorageTest.RejectsInvalidMealArgumentsWithoutChangingPlan
+[       OK ] StorageTest.RejectsInvalidMealArgumentsWithoutChangingPlan (1 ms)
+[----------] 1 test from StorageTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="StorageTest.RejectsUnknownRecipesWithoutChangingPlan" classname="StorageTest.RejectsUnknownRecipesWithoutChangingPlan" time="0.117971" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = StorageTest.RejectsUnknownRecipesWithoutChangingPlan
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StorageTest
+[ RUN      ] StorageTest.RejectsUnknownRecipesWithoutChangingPlan
+[       OK ] StorageTest.RejectsUnknownRecipesWithoutChangingPlan (2 ms)
+[----------] 1 test from StorageTest (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="StorageTest.RollsBackRecipeWhenSecondIngredientFails" classname="StorageTest.RollsBackRecipeWhenSecondIngredientFails" time="0.119455" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = StorageTest.RollsBackRecipeWhenSecondIngredientFails
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StorageTest
+[ RUN      ] StorageTest.RollsBackRecipeWhenSecondIngredientFails
+[       OK ] StorageTest.RollsBackRecipeWhenSecondIngredientFails (4 ms)
+[----------] 1 test from StorageTest (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="StorageTest.RollsBackRecipeWhenStatementCannotBePrepared" classname="StorageTest.RollsBackRecipeWhenStatementCannotBePrepared" time="0.129653" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = StorageTest.RollsBackRecipeWhenStatementCannotBePrepared
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StorageTest
+[ RUN      ] StorageTest.RollsBackRecipeWhenStatementCannotBePrepared
+[       OK ] StorageTest.RollsBackRecipeWhenStatementCannotBePrepared (6 ms)
+[----------] 1 test from StorageTest (6 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (6 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="StorageTest.RollsBackRecipeWhenCommitFails" classname="StorageTest.RollsBackRecipeWhenCommitFails" time="0.12478" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = StorageTest.RollsBackRecipeWhenCommitFails
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StorageTest
+[ RUN      ] StorageTest.RollsBackRecipeWhenCommitFails
+[       OK ] StorageTest.RollsBackRecipeWhenCommitFails (5 ms)
+[----------] 1 test from StorageTest (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="StorageTest.RejectsWriteWhenTransactionIsAlreadyOpen" classname="StorageTest.RejectsWriteWhenTransactionIsAlreadyOpen" time="0.127221" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = StorageTest.RejectsWriteWhenTransactionIsAlreadyOpen
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StorageTest
+[ RUN      ] StorageTest.RejectsWriteWhenTransactionIsAlreadyOpen
+[       OK ] StorageTest.RejectsWriteWhenTransactionIsAlreadyOpen (5 ms)
+[----------] 1 test from StorageTest (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="StorageTest.RejectsPathInMissingDirectory" classname="StorageTest.RejectsPathInMissingDirectory" time="0.122591" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = StorageTest.RejectsPathInMissingDirectory
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StorageTest
+[ RUN      ] StorageTest.RejectsPathInMissingDirectory
+[       OK ] StorageTest.RejectsPathInMissingDirectory (2 ms)
+[----------] 1 test from StorageTest (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="StorageTest.RejectsAndPreservesCorruptDatabaseFile" classname="StorageTest.RejectsAndPreservesCorruptDatabaseFile" time="0.128161" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = StorageTest.RejectsAndPreservesCorruptDatabaseFile
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StorageTest
+[ RUN      ] StorageTest.RejectsAndPreservesCorruptDatabaseFile
+[       OK ] StorageTest.RejectsAndPreservesCorruptDatabaseFile (2 ms)
+[----------] 1 test from StorageTest (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="WindowTest.ShowsValidationAndAddsRecipeToCatalog" classname="WindowTest.ShowsValidationAndAddsRecipeToCatalog" time="0.294986" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = WindowTest.ShowsValidationAndAddsRecipeToCatalog
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WindowTest
+[ RUN      ] WindowTest.ShowsValidationAndAddsRecipeToCatalog
+qt.qpa.fonts: Populating font family aliases took 37 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+[       OK ] WindowTest.ShowsValidationAndAddsRecipeToCatalog (169 ms)
+[----------] 1 test from WindowTest (169 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (169 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="WindowTest.CancelsDraftAndSavesRecipeWithoutInstructions" classname="WindowTest.CancelsDraftAndSavesRecipeWithoutInstructions" time="0.247089" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = WindowTest.CancelsDraftAndSavesRecipeWithoutInstructions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WindowTest
+[ RUN      ] WindowTest.CancelsDraftAndSavesRecipeWithoutInstructions
+qt.qpa.fonts: Populating font family aliases took 38 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+[       OK ] WindowTest.CancelsDraftAndSavesRecipeWithoutInstructions (125 ms)
+[----------] 1 test from WindowTest (125 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (125 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="WindowTest.AssignsReplacesAndRemovesMealInBothViews" classname="WindowTest.AssignsReplacesAndRemovesMealInBothViews" time="0.269301" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = WindowTest.AssignsReplacesAndRemovesMealInBothViews
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WindowTest
+[ RUN      ] WindowTest.AssignsReplacesAndRemovesMealInBothViews
+qt.qpa.fonts: Populating font family aliases took 38 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+[       OK ] WindowTest.AssignsReplacesAndRemovesMealInBothViews (128 ms)
+[----------] 1 test from WindowTest (128 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (128 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="WindowTest.PlannerDropdownsShowReadableListsAtMinimumWindowSize" classname="WindowTest.PlannerDropdownsShowReadableListsAtMinimumWindowSize" time="0.258655" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = WindowTest.PlannerDropdownsShowReadableListsAtMinimumWindowSize
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WindowTest
+[ RUN      ] WindowTest.PlannerDropdownsShowReadableListsAtMinimumWindowSize
+qt.qpa.fonts: Populating font family aliases took 38 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+This plugin does not support raise()
+This plugin does not support grabbing the keyboard
+This plugin does not support raise()
+This plugin does not support grabbing the keyboard
+This plugin does not support raise()
+This plugin does not support grabbing the keyboard
+This plugin does not support raise()
+This plugin does not support grabbing the keyboard
+[       OK ] WindowTest.PlannerDropdownsShowReadableListsAtMinimumWindowSize (131 ms)
+[----------] 1 test from WindowTest (131 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. ...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="WindowTest.ReportsWriteErrorsWithoutChangingCatalogOrMenu" classname="WindowTest.ReportsWriteErrorsWithoutChangingCatalogOrMenu" time="0.245294" status="run">
+		<properties />
+		<system-out>Note: Google Test filter = WindowTest.ReportsWriteErrorsWithoutChangingCatalogOrMenu
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WindowTest
+[ RUN      ] WindowTest.ReportsWriteErrorsWithoutChangingCatalogOrMenu
+qt.qpa.fonts: Populating font family aliases took 38 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+[       OK ] WindowTest.ReportsWriteErrorsWithoutChangingCatalogOrMenu (120 ms)
+[----------] 1 test from WindowTest (120 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (120 ms total)
+[  PASSED  ] 1 test.
+</system-out>
+	</testcase>
+	<testcase name="AppStarts" classname="AppStarts" time="0.589174" status="run">
+		<properties />
+		<system-out>qt.qpa.fonts: Populating font family aliases took 38 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+</system-out>
+	</testcase>
+	<testcase name="AppRejectsInvalidDataDirectory" classname="AppRejectsInvalidDataDirectory" time="0.240566" status="run">
+		<properties />
+		<system-out>qt.qpa.fonts: Populating font family aliases took 39 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+This plugin does not support propagateSizeHints()
+</system-out>
+	</testcase>
+	<testcase name="AppRejectsEmptyDataDirectory" classname="AppRejectsEmptyDataDirectory" time="0.235395" status="run">
+		<properties />
+		<system-out>qt.qpa.fonts: Populating font family aliases took 38 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+This plugin does not support propagateSizeHints()
+</system-out>
+	</testcase>
+</testsuite>

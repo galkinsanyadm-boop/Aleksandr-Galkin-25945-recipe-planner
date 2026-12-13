@@ -57,6 +57,12 @@ open build/recipe_planner.app
 - [`reports/`](reports/) — XML-отчёты с результатами тестов и покрытием кода.
 - [`tools/`](tools/) — скрипт для запуска тестов и формирования отчётов.
 
+## Документация Doxygen
+
+Установите Doxygen и Graphviz. На Ubuntu можно использовать `sudo apt install doxygen graphviz`, на macOS с Homebrew — `brew install doxygen graphviz`.
+
+Из папки проекта выполните `doxygen Doxyfile` и откройте `docs/html/index.html` в браузере. В разделе **Classes** есть описания модели, хранилища и главного окна. Диаграмма наследования `MenuView` находится в **Class Hierarchy**.
+
 ## Тесты
 
 GoogleTest проверяет [модель](tests/model_test.cpp), [SQLite](tests/storage_test.cpp) и [работу окна](tests/window_test.cpp). Тесты базы используют отдельные временные файлы или базу в памяти. CTest также проверяет запуск программы и ошибки открытия папки данных.

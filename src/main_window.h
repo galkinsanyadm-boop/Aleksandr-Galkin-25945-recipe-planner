@@ -6,6 +6,9 @@
 #include <QMainWindow>
 #include <vector>
 
+/// @file
+/// @brief Main window for the recipe catalog and meal planner.
+
 class QComboBox;
 class QLabel;
 class QLineEdit;
@@ -19,8 +22,12 @@ namespace meals {
 
 class Storage;
 
+/// @brief Qt window with the recipe catalog and weekly planner.
 class MainWindow : public QMainWindow {
 public:
+    /// @brief Opens the window with saved recipes and meal assignments.
+    /// @param storage Storage that stays open for the lifetime of the window.
+    /// @param parent Optional parent widget.
     explicit MainWindow(Storage& storage, QWidget* parent = nullptr);
 
 private:

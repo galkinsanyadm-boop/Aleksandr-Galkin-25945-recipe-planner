@@ -1,0 +1,21 @@
+PROJECT_NAME            = "Recipe Planner"
+PROJECT_BRIEF           = "C++ classes for recipes and weekly meal plans."
+OUTPUT_LANGUAGE         = English
+OUTPUT_DIRECTORY        = docs
+FULL_PATH_NAMES         = NO
+
+INPUT                   = src
+FILE_PATTERNS           = *.h
+EXTRACT_PRIVATE         = NO
+
+WARN_AS_ERROR           = YES
+WARN_IF_UNDOCUMENTED     = YES
+WARN_NO_PARAMDOC        = YES
+WARN_IF_UNDOC_ENUM_VAL  = YES
+
+GENERATE_HTML           = YES
+GENERATE_LATEX          = NO
+HAVE_DOT                = YES
+CLASS_GRAPH             = YES
+COLLABORATION_GRAPH     = NO
+DOT_IMAGE_FORMAT        = svg

@@ -4,7 +4,41 @@
 
 ## Сборка и запуск
 
-Нужны CMake 3.24 или новее, компилятор с поддержкой C++17 и Qt 6 с модулями Widgets и SQL и драйвером QSQLITE. Команды выполняются из корня репозитория. Для Qt из Homebrew передайте префикс установки при настройке CMake.
+Скачайте проект на GitHub через **Code → Download ZIP** и распакуйте архив. Команды сборки выполняются из папки, где лежит `CMakeLists.txt`. Для запуска приложения нужны CMake 3.24 или новее, компилятор C++17 и Qt 6 с модулями Widgets, SQL и драйвером QSQLITE.
+
+### Windows (x64)
+
+Установите [MSYS2](https://www.msys2.org/) и откройте **MSYS2 UCRT64** через меню «Пуск». Обновите пакеты командой `pacman -Syu`. Если терминал закроется во время обновления, снова откройте **MSYS2 UCRT64** и повторите команду.
+
+```sh
+pacman -S --needed mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-cmake \
+  mingw-w64-ucrt-x86_64-ninja mingw-w64-ucrt-x86_64-qt6-base
+```
+
+Перейдите в папку проекта командой `cd`. Используйте прямые косые черты и заключите путь в кавычки. Например, `cd "C:/Users/User/Downloads/Aleksandr-Galkin-25945-recipe-planner-main"`. Соберите и запустите приложение в том же терминале.
+
+```sh
+cmake -S . -B build-windows -G Ninja -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF \
+  "-DCMAKE_PREFIX_PATH=$(cygpath -m /ucrt64)"
+cmake --build build-windows
+./build-windows/recipe_planner.exe
+```
+
+### Linux (Ubuntu 24.04)
+
+Установите пакеты и выполните команды из папки проекта в терминале графической среды Ubuntu.
+
+```sh
+sudo apt update
+sudo apt install build-essential cmake qt6-base-dev libqt6sql6-sqlite
+cmake -S . -B build-linux -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF
+cmake --build build-linux
+./build-linux/recipe_planner
+```
+
+### macOS
+
+Для установки зависимостей через Homebrew выполните `brew install cmake qtbase`, затем соберите и откройте приложение.
 
 ```sh
 cmake -S . -B build -DBUILD_TESTING=OFF -DCMAKE_PREFIX_PATH="$(brew --prefix qtbase)"
@@ -12,7 +46,7 @@ cmake --build build
 open build/recipe_planner.app
 ```
 
-Если Qt установлен другим способом, передайте каталог установки через `CMAKE_PREFIX_PATH`. На Linux исполняемый файл находится в `build/recipe_planner`.
+Если Qt установлен другим способом, передайте каталог установки через `CMAKE_PREFIX_PATH`.
 
 При первом запуске программа создаёт `recipes.sqlite` в папке данных приложения. На macOS это `~/Library/Application Support/RecipePlanner/recipes.sqlite`.
 
